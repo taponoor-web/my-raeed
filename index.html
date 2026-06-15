@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    
+    <!-- Google tag (gtag.js) - Google Ads Tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16706422602"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-16706422602');
+    </script>
+
+    <!-- Event snippet for conversion tracking (calls & WhatsApp) -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-16706422602/VeKpCPn8tL8cEMqOn54-',
+          'event_callback': callback
+      });
+      return false;
+    }
+    
+    function makePhoneCall(phoneNumber) {
+      var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+        if (cleanNumber.startsWith('965')) {
+          cleanNumber = '+' + cleanNumber;
+        } else {
+          cleanNumber = '+965' + cleanNumber;
+        }
+      }
+      var telUrl = 'tel:' + cleanNumber;
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(telUrl);
+      }
+      setTimeout(function() {
+        window.location.href = telUrl;
+      }, 150);
+      return false;
+    }
+
+    function trackWhatsAppClick() {
+      var whatsappNumber = '66165245';
+      var url = 'https://wa.me/' + whatsappNumber;
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(url);
+      }
+      setTimeout(function() {
+        window.open(url, '_blank');
+      }, 150);
+      return false;
+    }
+    </script>
+
+    <!-- Structured Data for SEO - Stove & Oven Repair Kuwait -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "فني طباخات - تصليح افران وطباخات",
+        "provider": {
+            "@type": "LocalBusiness",
+            "name": "فني طباخات العارضية - تصليح افران الكويت",
+            "telephone": "+96566165245",
+            "areaServed": "Kuwait",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "العارضية",
+                "addressCountry": "Kuwait"
+            },
+            "openingHours": "Mo-Su 00:00-23:59",
+            "priceRange": "تنافسي"
+        },
+        "description": "نوفر فني تصليح طباخات وافران في العارضية والكويت بأكملها. صيانة دورية، غسيل طباخات، توفير قطع غيار، اصلاح جميع الأعطال. خدمة 24 ساعة.",
+        "availableService": [
+            "تصليح طباخات غاز وكهرباء",
+            "صيانة دورية للطباخات",
+            "غسيل جميع أنواع الطباخات",
+            "توفير قطع الغيار الأصلية",
+            "اصلاح افران العارضية",
+            "تسليك عيون الغاز"
+        ]
+    }
+    </script>
+
+    <title>فني طباخات العارضية الكويت | تصليح افران | صيانة طباخات | 66165245</title>
+    <meta name="description" content="✅ فني طباخات العارضية الكويت: تصليح افران غاز وكهرباء، صيانة دورية، غسيل طباخات، توفير قطع غيار، خدمة 24 ساعة طوال الأسبوع. اتصل 66165245">
+    <meta name="keywords" content="فني طباخات, فني طباخات العارضية, تصليح طباخات الكويت, فني اصلاح افران, صيانة طباخات, غسيل طباخات, قطع غيار طباخات, اصلاح افران العارضية, فني طباخات حولي, فني طباخات الجهراء, تصليح افران غاز, طباخات كهرباء, تسليك عيون الغاز, فني طباخات منازل">
+    <meta name="location" content="Kuwait, Al Ardiyah">
+
+    <!-- Fonts & Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-blue: #0D47A1;
+            --vibrant-blue: #1565C0;
+            --bright-blue: #1976D2;
+            --gold: #FFC107;
+            --warm-orange: #FF8F00;
+            --clean-white: #FFFFFF;
+            --soft-bg: #E3F2FD;
+            --text-dark: #0D47A1;
+            --text-gray: #1565C0;
+            --call-blue: #00E5FF;
+            --whatsapp-green: #25D366;
+            --accent-coral: #FF5252;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        /* Scrolling Banner */
+        .scrolling-banner {
+            background: linear-gradient(90deg, #FF8F00, #FFC107, #FF8F00);
+            color: #4E2E00;
+            padding: 12px 0;
+            overflow: hidden;
+            font-weight: 800;
+            font-size: 1rem;
+            border-bottom: 3px solid var(--primary-blue);
+            text-shadow: 1px 1px 0 rgba(255,255,255,0.5);
+        }
+        
+        .scrolling-content {
+            display: inline-block;
+            white-space: nowrap;
+            animation: scroll 28s linear infinite;
+            padding-left: 100%;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(135deg, #0D47A1, #1565C0);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom: 3px solid var(--gold);
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            color: var(--gold);
+            font-weight: 900;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            background: rgba(0,0,0,0.1);
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+        }
+        
+        .phone-display {
+            background: var(--gold);
+            color: #0D47A1;
+            font-weight: 800;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        .phone-display:hover {
+            transform: scale(1.05);
+            background: white;
+            color: #0D47A1;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(120deg, #0D47A1, #1565C0, #1976D2);
+            color: white;
+            padding: 5rem 2rem 7rem;
+            text-align: center;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: "🔥 🧑‍🔧 🍳 🔧 🛠️ ❄️";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            font-size: 8rem;
+            opacity: 0.1;
+            white-space: nowrap;
+            pointer-events: none;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 40%, rgba(255,193,7,0.15), transparent);
+        }
+        
+        .hero h1, .hero p, .hero-buttons {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 900;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 750px;
+            margin: 0 auto 2rem;
+            color: #FFF9C4;
+            font-weight: 600;
+            animation: fadeInUp 1s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2rem;
+            margin-top: 2rem;
+            animation: fadeInUp 1.2s ease;
+        }
+        
+        .hero-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 2rem;
+            border-radius: 60px;
+            color: white;
+            text-decoration: none;
+            font-weight: 800;
+            transition: all 0.3s;
+            background: #FF8F00;
+            font-size: 1.2rem;
+            box-shadow: 0 8px 20px rgba(255,143,0,0.5);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+            filter: brightness(1.05);
+        }
+        
+        .secondary-btn {
+            background: #FF8F00;
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn {
+            background: var(--whatsapp-green);
+            box-shadow: 0 8px 20px rgba(37,211,102,0.5);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 8px 20px rgba(255,143,0,0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 12px 30px rgba(255,143,0,0.7); }
+            100% { transform: scale(1); box-shadow: 0 8px 20px rgba(255,143,0,0.4); }
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            background: linear-gradient(to bottom, #FFFFFF, #E3F2FD);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #0D47A1;
+            font-size: 2.2rem;
+            font-weight: 900;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 100px;
+            height: 5px;
+            background: linear-gradient(90deg, #FFC107, #FF8F00, #FFC107);
+            margin: 0.8rem auto 0;
+            border-radius: 10px;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 30px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            transition: all 0.4s;
+            border-bottom: 5px solid var(--gold);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(255,193,7,0.15), transparent);
+            border-radius: 50%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 40px rgba(0,0,0,0.12);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: #1565C0;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: #E3F2FD;
+            padding: 0.8rem;
+            border-radius: 20px;
+        }
+        
+        .service-list {
+            padding-right: 20px;
+            line-height: 2;
+            font-size: 1rem;
+        }
+        
+        .service-list li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .service-list li::before {
+            content: "🔧";
+            color: #FF8F00;
+            font-weight: bold;
+            position: absolute;
+            right: 0;
+        }
+        
+        /* Floating buttons */
+        .floating-btns {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            gap: 1rem;
+        }
+        
+        .floating-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1.2rem 2rem;
+            border-radius: 60px;
+            color: white;
+            background: #FF8F00;
+            text-decoration: none;
+            font-weight: 800;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .floating-btn:hover {
+            transform: scale(1.08);
+        }
+        
+        .floating-whatsapp {
+            background: var(--whatsapp-green);
+        }
+        
+        .why-us {
+            padding: 5rem 2rem;
+            background: white;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 3rem auto 0;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(145deg, #FFFFFF, #E3F2FD);
+            border-radius: 40px;
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: #FF8F00;
+            margin-bottom: 1rem;
+        }
+        
+        /* Types Section - Specialties */
+        .types-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #E3F2FD, #FFFFFF);
+        }
+        
+        .types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.8rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .type-item {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 28px;
+            text-align: center;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.06);
+            transition: all 0.3s;
+            border-bottom: 4px solid #1565C0;
+        }
+        
+        .type-item:hover {
+            transform: translateY(-6px);
+            background: linear-gradient(145deg, #FFFFFF, #E3F2FD);
+        }
+        
+        .type-item h3 {
+            color: #0D47A1;
+            font-weight: 800;
+        }
+        
+        /* Contact Form */
+        .contact-form {
+            padding: 5rem 2rem;
+            background: #E3F2FD;
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 40px;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.08);
+        }
+        
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+            color: #0D47A1;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.9rem;
+            border-radius: 30px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+        .submit-btn {
+            background: #FF8F00;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 60px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            font-size: 1.1rem;
+        }
+        
+        .submit-btn:hover {
+            background: #1565C0;
+            color: white;
+            transform: scale(1.02);
+        }
+        
+        .hours-badge {
+            background: var(--gold);
+            color: #0D47A1;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 800;
+            display: inline-block;
+            margin-top: 1rem;
+            animation: pulse 2s infinite;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        .contact-info {
+            background: #FFFDE7;
+            padding: 2rem;
+            border-radius: 35px;
+            text-align: center;
+            margin-top: 2rem;
+            border: 2px solid var(--gold);
+        }
+        
+        /* Keywords cloud */
+        .keywords-cloud {
+            background: #FFFFFF;
+            padding: 2rem 1rem;
+            border-radius: 40px;
+            margin: 2rem auto;
+            max-width: 1300px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        
+        .keywords-title {
+            text-align: center;
+            color: #0D47A1;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+            font-size: 1.6rem;
+        }
+        
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            max-height: 280px;
+            overflow-y: auto;
+            padding: 0.5rem;
+        }
+        
+        .service-tag {
+            background: linear-gradient(135deg, #1565C0, #0D47A1);
+            color: white;
+            font-weight: bold;
+            padding: 8px 18px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+            border: 1px solid #FFC107;
+            cursor: default;
+            white-space: nowrap;
+        }
+        
+        .service-tag:hover {
+            transform: scale(1.03);
+            background: #FF8F00;
+            color: #0D47A1;
+            border-color: #0D47A1;
+        }
+        
+        .simple-footer {
+            background: linear-gradient(135deg, #0D47A1, #1565C0);
+            color: white;
+            border-top: 5px solid var(--gold);
+            text-align: center;
+            padding: 2rem;
+        }
+        .footer-phone {
+            font-size: 1.3rem;
+            cursor: pointer;
+            margin: 0.5rem 0;
+            display: inline-block;
+            background: var(--gold);
+            color: #0D47A1;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .service-tag {
+                font-size: 0.7rem;
+                padding: 5px 12px;
+            }
+            .navbar .logo {
+                font-size: 0.9rem;
+            }
+            .phone-display {
+                font-size: 0.9rem;
+                padding: 0.4rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scrolling-banner">
+        <div class="scrolling-content">
+            🔧 فني طباخات العارضية | تصليح افران غاز وكهرباء | صيانة دورية | غسيل جميع أنواع الطباخات | توفير قطع غيار أصلية | اصلاح فوري | خدمة 24 ساعة طوال الأسبوع | اتصل الآن 66165245 🔧
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">🔧 فني طباخات العارضية - تصليح افران ومكاوي 🔧</div>
+        <div class="phone-display" onclick="makePhoneCall('66165245')">
+            <i class="fas fa-phone-alt"></i> 66165245
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hours-badge">
+            <i class="fas fa-clock"></i> خدمة طوارئ 24 ساعة | طوال الأسبوع | ضمان فني محترف
+        </div>
+        <h1>🔧 فني طباخات العارضية - تصليح أفران وطباخات بالكويت بأعلى جودة 🔧</h1>
+        <p>✅ نوفر لكم فني متخصص لتصليح طباخات العارضية وجميع مناطق الكويت. صيانة دورية للطباخات حفاظاً من التلف، غسيل جميع أنواع الطباخات، توفير كافة قطع الغيار، اصلاح أي طباخ على يد خبراء. خدمة مدار الساعة 24/7.</p>
+        <div class="hero-buttons">
+            <button class="hero-btn secondary-btn" onclick="makePhoneCall('66165245')">
+                <i class="fas fa-phone-volume"></i>
+                اتصل الآن لطلب فني
+            </button>
+            <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick()">
+                <i class="fab fa-whatsapp"></i>
+                واتساب - استشارة فورية
+            </button>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 class="section-title">خدماتنا المتخصصة في تصليح الطباخات والأفران</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tools service-icon"></i>
+                <h3>تصليح طباخات وافران</h3>
+                <ul class="service-list">
+                    <li>فني تصليح طباخات غاز وكهرباء بالعارضية</li>
+                    <li>اصلاح أعطال الفرن - عدم التسخين أو التوزيع غير المنتظم</li>
+                    <li>تسليك عيون الغاز وإصلاح مفاتيح التشغيل</li>
+                    <li>معالجة مشكلة الموقد الساخن جداً أو عدم الاشتعال</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-broom service-icon"></i>
+                <h3>غسيل وصيانة دورية</h3>
+                <ul class="service-list">
+                    <li>غسيل جميع أنواع الطباخات (غاز - كهرباء - اندكشن)</li>
+                    <li>صيانة دورية للطباخات حفاظاً من التلف الدائم</li>
+                    <li>تنظيف البوتجازات وإزالة الدهون والرواسب</li>
+                    <li>فحص شامل للسلامة والتأكد من كفاءة التشغيل</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-microchip service-icon"></i>
+                <h3>قطع غيار وتشخيص دقيق</h3>
+                <ul class="service-list">
+                    <li>توفير جميع قطع الغيار الأصلية للطباخات والأفران</li>
+                    <li>استبدال المشعل، الصمامات، الحساسات، مفاتيح التحكم</li>
+                    <li>اطلاع الزبون على كافة الخطوات والحلول المعتمدة</li>
+                    <li>ضمان على القطع والفنية لمدة طويلة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="types-section">
+        <h2 class="section-title">مشاكل شائعة؟ نحن الحل الفوري في العارضية والكويت</h2>
+        <div class="types-grid">
+            <div class="type-item"><h3><i class="fas fa-fire-extinguisher"></i> الموقد لا يشتعل</h3><p>فحص وصيانة وشعلات ومفاتيح الغاز - حل سريع وأكيد.</p></div>
+            <div class="type-item"><h3><i class="fas fa-thermometer-half"></i> حرارة غير منتظمة</h3><p>اصلاح مستشعرات درجة الحرارة في الفرن - خبز مثالي.</p></div>
+            <div class="type-item"><h3><i class="fas fa-door-closed"></i> باب الفرن عالق</h3><p>إصلاح مزلاج وقفل الفرن - فتح وإغلاق سلس.</p></div>
+            <div class="type-item"><h3><i class="fas fa-lightbulb"></i> المؤشر لا يعمل</h3><p>استبدال المفاتيح التالفة أو الأسلاك الداخلية.</p></div>
+            <div class="type-item"><h3><i class="fas fa-smog"></i> تسرب غاز أو روائح</h3><p>كشف تسريبات وفحص خراطيم ووصلات الغاز بأمان.</p></div>
+            <div class="type-item"><h3><i class="fas fa-charging-station"></i> طباخة لا تسخن</h3><p>تصليح عناصر التسخين والقطع الالكترونية.</p></div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <h2 class="section-title">لماذا تختار فني طباخات العارضية؟ خبرة واحترافية</h2>
+        <div class="features">
+            <div class="feature-item"><i class="fas fa-user-check feature-icon"></i><h3>فنيون خبراء</h3><p>فريق مدرب ومتخصص في اصلاح جميع موديلات الطباخات والأفران.</p></div>
+            <div class="feature-item"><i class="fas fa-stopwatch feature-icon"></i><h3>الاستجابة السريعة</h3><p>نصل إلى منزلك خلال وقت قياسي في العارضية وجميع مناطق الكويت.</p></div>
+            <div class="feature-item"><i class="fas fa-wrench feature-icon"></i><h3>ضمان على الخدمة</h3><p>نضمن جودة الإصلاح ونوفر ضماناً على قطع الغيار والصنعة.</p></div>
+            <div class="feature-item"><i class="fas fa-calendar-alt feature-icon"></i><h3>خدمة 24/7</h3><p>متوفرون طوال أيام الأسبوع بما في ذلك العطلات الرسمية للطوارئ.</p></div>
+        </div>
+    </section>
+
+    <!-- كلمات البحث المحسنة (فني طباخات - تصليح افران - الكويت) -->
+    <div class="keywords-cloud">
+        <div class="keywords-title">🔍 كلمات البحث الأكثر طلباً - فني طباخات العارضية وتصليح الأفران في الكويت</div>
+        <div class="tags-container">
+            <span class="service-tag">فني طباخات</span><span class="service-tag">فني طباخات العارضية</span><span class="service-tag">تصليح طباخات الكويت</span><span class="service-tag">فني اصلاح افران</span>
+            <span class="service-tag">صيانة طباخات</span><span class="service-tag">غسيل طباخات</span><span class="service-tag">قطع غيار طباخات</span><span class="service-tag">اصلاح افران العارضية</span>
+            <span class="service-tag">فني طباخات حولي</span><span class="service-tag">فني طباخات الجهراء</span><span class="service-tag">تصليح افران غاز</span><span class="service-tag">طباخات كهرباء</span>
+            <span class="service-tag">تسليك عيون الغاز</span><span class="service-tag">فني طباخات منازل</span><span class="service-tag">اصلاح طباخات اندكشن</span><span class="service-tag">فني بوتجازات</span>
+            <span class="service-tag">تصليح فرن غاز</span><span class="service-tag">فني تصليح افران كهرباء</span><span class="service-tag">صيانة دورية طباخات</span><span class="service-tag">فني طباخات مبارك الكبير</span>
+            <span class="service-tag">فني طباخات الفروانية</span><span class="service-tag">رقم فني طباخات العارضية</span><span class="service-tag">افضل فني طباخات الكويت</span><span class="service-tag">تصليح شعلات الغاز</span>
+            <span class="service-tag">تبديل سخانات طباخات</span><span class="service-tag">اصلاح مستشعر الفرن</span><span class="service-tag">فني طباخات 24 ساعة</span><span class="service-tag">خدمة طباخات طوارئ</span>
+        </div>
+    </div>
+
+    <section class="contact-form" id="contact">
+        <h2 class="section-title">اطلب فني طباخات الآن - معاينة وتصليح فوري</h2>
+        <div class="form-container">
+            <form id="contactForm">
+                <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" required></div>
+                <div class="form-group"><label for="phone">رقم الهاتف (واتساب)</label><input type="tel" id="phone" required></div>
+                <div class="form-group"><label for="area">المنطقة (العارضية - حولي - الجهراء ..)</label><input type="text" id="area" required placeholder="مثال: العارضية قطعة 3"></div>
+                <div class="form-group"><label for="service">نوع العطل / الخدمة المطلوبة</label><select id="service"><option>تصليح طباخة غاز - عدم اشتعال</option><option>تصليح فرن كهرباء - لا يسخن</option><option>غسيل طباخة وصيانة دورية</option><option>تسليك عيون الغاز</option><option>استبدال قطع غيار (مشعل / صمام)</option><option>باب الفرن عالق أو كسور</option><option>تسرب غاز / روائح غير طبيعية</option></select></div>
+                <div class="form-group"><label for="message">وصف تفصيلي (نوع الطباخة، الموديل، المشكلة بالتفصيل)</label><textarea id="message" placeholder="مثال: طباخة غاز ماركة يونيفرس، الموقد الخلفي لا يشتغل، الفرن لا يخبز بشكل متساوٍ"></textarea></div>
+                <button type="submit" class="submit-btn"><i class="fas fa-tools"></i> اطلب فني الآن واحصل على عرض سعر</button>
+            </form>
+        </div>
+        <div class="contact-info">
+            <i class="fas fa-phone-alt"></i> <strong>اتصل أو واتساب على الرقم الموحد: 66165245</strong><br>
+            <i class="fab fa-whatsapp"></i> واتساب خدمة فورية: <strong onclick="trackWhatsAppClick()" style="cursor:pointer;">66165245</strong><br>
+            <i class="fas fa-map-marker-alt"></i> نخدم العارضية وجميع مناطق الكويت | خدمة 24 ساعة طوال الأسبوع ✓ فنيون خبراء ✓ ضمان على الإصلاحات
+        </div>
+    </section>
+
+    <div class="floating-btns">
+        <button class="floating-btn" onclick="makePhoneCall('66165245')"><i class="fas fa-phone"></i> اتصل فوراً</button>
+        <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick()"><i class="fab fa-whatsapp"></i> واتساب</button>
+    </div>
+
+    <div class="simple-footer">
+        <p>🔧 فني طباخات العارضية - تصليح أفران، صيانة، غسيل، قطع غيار - خدمة فورية وأسعار منافسة 🔧</p>
+        <div class="footer-phone" onclick="makePhoneCall('66165245')"><i class="fas fa-phone"></i> 66165245</div>
+        <p>جميع الحقوق محفوظة © 2026 | فني طباخات الكويت - اتصل الآن وسيتم الرد خلال دقائق</p>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion();
+            }
+            alert('✅ شكراً لتواصلك! سيقوم فريق فنيي الطباخات بالاتصال بك فوراً لتحديد موعد الصيانة أو التصليح. خدمة فورية 24 ساعة.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
